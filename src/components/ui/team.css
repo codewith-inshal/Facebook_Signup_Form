@@ -1,0 +1,92 @@
+.team-section {
+  text-align: center;
+  padding: 80px 100px;
+  animation: fadeIn 1.2s ease forwards;
+}
+
+.team-header h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+.team-header p {
+  color: #666;
+  font-size: 15px;
+  margin-bottom: 60px;
+  line-height: 1.6;
+}
+
+/* ---------- TEAM GRID ---------- */
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ---------- TEAM MEMBER CARD ---------- */
+.team-member {
+  width: 300px;
+  text-align: center;
+  transition: all 0.3s ease;
+  animation: fadeInUp 1.3s ease forwards;
+}
+
+.team-member img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: all 0.4s ease;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.team-member:hover img {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(52, 126, 255, 0.25);
+}
+
+.team-member h3 {
+  margin: 18px 0 5px;
+  color: #000;
+  font-size: 18px;
+}
+
+.team-member .role {
+  color: #347eff;
+  font-size: 13px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.team-member p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-top: 10px;
+}
+
+/* ---------- ANIMATIONS ---------- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

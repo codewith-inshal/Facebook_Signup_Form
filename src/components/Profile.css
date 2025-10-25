@@ -1,0 +1,115 @@
+/* Profile.css */
+
+/* Background layout */
+.profile-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f0f4ff, #e5ecf6);
+  padding: 2rem;
+}
+
+/* Profile Card Container */
+.profile-card {
+  background-color: #fff;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  width: 350px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Header Section */
+.profile-header {
+  background: linear-gradient(135deg, #6c63ff, #5a55ea);
+  padding: 2rem 1rem;
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.profile-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff;
+  margin-bottom: 1rem;
+}
+
+.profile-name {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+/* Bio */
+.profile-bio {
+  padding: 1rem 1.5rem;
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* Follow Button */
+.follow-btn {
+  background: linear-gradient(135deg, #6c63ff, #5a55ea);
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 30px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  margin-bottom: 1rem;
+}
+
+.follow-btn:hover {
+  background: linear-gradient(135deg, #5a55ea, #4b47d6);
+  transform: scale(1.05);
+}
+
+/* Stats Section */
+.profile-stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 1.5rem 0;
+  background-color: #fafafa;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 0.3rem;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .profile-card {
+    width: 90%;
+  }
+
+  .profile-avatar {
+    width: 75px;
+    height: 75px;
+  }
+
+  .profile-name {
+    font-size: 1.2rem;
+  }
+}
