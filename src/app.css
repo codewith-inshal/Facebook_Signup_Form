@@ -3,3 +3,24 @@
   padding: 0;
   box-sizing: border-box;
 }
+.app-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f1f5f9;
+}
+
+.open-btn {
+  background-color: #2563eb;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.open-btn:hover {
+  background-color: #1e40af;
+}
