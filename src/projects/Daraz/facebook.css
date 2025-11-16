@@ -1,0 +1,144 @@
+/* src/facebook.css */
+
+/* page */
+.fb-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 40px 16px;
+  background: #f3f4f6;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+}
+
+/* logo */
+.fb-logo {
+  font-size: 48px;
+  color: #1877f2;
+  font-weight: 700;
+  margin-bottom: 18px;
+  letter-spacing: -1px;
+}
+
+/* card */
+.fb-card {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.08);
+  border: 1px solid #e5e7eb;
+}
+
+/* headings */
+.fb-title {
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 6px;
+}
+.fb-sub {
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+/* inputs grid */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* inputs */
+.input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+.input:focus {
+  outline: 2px solid rgba(24, 119, 242, 0.15);
+  outline-offset: 0;
+}
+
+/* selects row */
+.grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  margin-top: 8px;
+}
+.select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+/* label small */
+.label-small {
+  font-size: 12px;
+  font-weight: 600;
+  color: #374151;
+}
+
+/* gender */
+.gender-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  margin-top: 8px;
+}
+.gender-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* button */
+.btn {
+  width: 100%;
+  background: #16a34a; /* green-600 */
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  margin-top: 8px;
+  cursor: pointer;
+}
+.btn:hover {
+  filter: brightness(0.95);
+}
+
+/* submitted output */
+.output {
+  margin-top: 18px;
+  max-width: 420px;
+  width: 100%;
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 10px rgba(2, 6, 23, 0.06);
+}
+.output pre {
+  background: #f3f4f6;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  overflow: auto;
+}

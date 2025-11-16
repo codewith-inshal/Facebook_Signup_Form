@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { FaEye, FaEyeSlash } from "react-icons/fa";
-import "./SignupModal.css"; // import external css
+import "./SignupModal.css";
 
 const SignupModal = ({ isOpen, onClose }) => {
   const [formData, setFormData] = useState({
